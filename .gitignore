@@ -1,0 +1,6 @@
+# ESB
+.cache/
+.env
+
+# Python
+__pycache__/
